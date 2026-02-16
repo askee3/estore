@@ -1,0 +1,312 @@
+/* Small, rounded carousel buttons */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark transparent */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* Change background to blue on hover */
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background-color: blue !important;
+}
+
+/* Make the icons smaller */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Smooth transition for sliding effect */
+#carouselRow {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+
+.feature-box {
+    background-color: #f4f7fb; /* Light gray-blue background */
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+
+.feature-box i {
+    color: #30475e; /* Dark grayish-blue */
+    font-size: 40px;
+    margin-bottom: 15px;
+    transition: color 0.3s ease-in-out;
+}
+
+.feature-box h5 {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.feature-box p {
+    color: #5a6d7c;
+    font-size: 14px;
+}
+
+/* Hover Effect */
+.feature-box:hover {
+    background-color: #ffffff; /* White background */
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    transform: translateY(-5px); /* Slight lift */
+}
+
+.feature-box:hover i {
+    color: #1e5895; /* Change icon color to blue */
+}
+
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .btn {
+        padding: 10px 20px;
+    }
+
+    .card {
+        position: relative;
+        overflow: hidden;
+        height: 550px; /* Ensure all cards have the same height */
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border-radius: 10px;
+    }
+    
+    .card .position-relative {
+        position: relative;
+        height: 350px; /* Adjust height for images */
+        overflow: hidden;
+    }
+    
+    .card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: opacity 0.3s ease;
+    }
+    
+    .card .hover-img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+    
+    .card:hover .hover-img {
+        opacity: 1;
+    }
+    
+    .card:hover .main-img {
+        opacity: 0;
+    }
+    
+    /* Keep card body same size */
+    .card-body {
+        height: 200px; /* Adjusted for button placement */
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        text-align: center;
+    }
+    .card-img-top {
+        transition: transform 0.3s ease-in-out;
+    }
+    
+    .card-img-top:hover {
+        transform: scale(1.05);
+    }
+    
+    
+    /* Fix button inside card */
+    .card-body button {
+        margin-top: auto;
+        padding: 10px;
+        width: 100%;
+    }
+    
+    /* Ensure equal column height */
+    .row > .col-md-3 {
+        display: flex;
+    }
+/* Make the background full width */
+[data-aos] {
+    opacity: 0;
+    transition: opacity 1s ease-in-out, transform 1s ease-in-out;
+}
+.custom-button {
+    background-color: #0a53be; /* Blue color */
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 50px; /* Makes it rounded */
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.custom-button:hover {
+    background-color: #084298; /* Darker blue on hover */
+    transform: scale(1.05); /* Slight increase in size */
+}
+.newsletter-section {
+    background-color: #f4f7fc; /* Light grayish-blue background */
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.newsletter-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e293b; /* Dark blue */
+    margin-bottom: 10px;
+}
+
+.newsletter-text {
+    font-size: 16px;
+    color: #64748b; /* Muted text */
+    margin-bottom: 20px;
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    padding: 8px;
+    border-radius: 50px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.newsletter-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 50px;
+    width: 100%;
+}
+
+.newsletter-button {
+    background-color: #0a53be;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.newsletter-button:hover {
+    background-color: #084298;
+}
+.hero-section {
+    max-width: 600px;
+    margin: 50px auto;
+    text-align: left;
+}
+
+.badge {
+    background-color: #e5edff;
+    color: #0a53be;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    font-size: 42px;
+    font-weight: bold;
+    color: #1e293b;
+    line-height: 1.2;
+}
+
+.highlight {
+    color: #0a53be;
+    position: relative;
+}
+
+.highlight::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 6px;
+    background-color: #e5edff;
+    z-index: -1;
+}
+
+.hero-text {
+    font-size: 16px;
+    color: #64748b;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary {
+    background-color: #0a53be;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+    background-color: #084298;
+}
+
+.btn-secondary {
+    background-color: white;
+    border: 2px solid #cbd5e1;
+    color: #1e293b;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-secondary:hover {
+    background-color: #f1f5f9;
+}
